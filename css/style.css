@@ -1,0 +1,19 @@
+﻿.hero {
+  min-height: 80vh;
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+}
+.hero .badge {
+  letter-spacing: 0.12em;
+}
+.section-title {
+  font-size: clamp(1.8rem, 2vw, 2.4rem);
+}
+.social-icon {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f8f9fa;
+}
